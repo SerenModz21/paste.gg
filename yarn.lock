@@ -23,35 +23,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@commitlint/cli@npm:21.2.4":
-  version: 21.2.4
-  resolution: "@commitlint/cli@npm:21.2.4"
+"@commitlint/cli@npm:21.3.0":
+  version: 21.3.0
+  resolution: "@commitlint/cli@npm:21.3.0"
   dependencies:
-    "@commitlint/config-conventional": "npm:^21.2.4"
-    "@commitlint/format": "npm:^21.2.3"
-    "@commitlint/lint": "npm:^21.2.4"
-    "@commitlint/load": "npm:^21.2.4"
-    "@commitlint/read": "npm:^21.2.3"
-    "@commitlint/types": "npm:^21.2.3"
+    "@commitlint/config-conventional": "npm:^21.3.0"
+    "@commitlint/format": "npm:^21.3.0"
+    "@commitlint/lint": "npm:^21.3.0"
+    "@commitlint/load": "npm:^21.3.0"
+    "@commitlint/read": "npm:^21.3.0"
+    "@commitlint/types": "npm:^21.3.0"
     tinyexec: "npm:^1.0.0"
     yargs: "npm:^18.0.0"
   bin:
     commitlint: cli.js
-  checksum: 10/765db731fec29796ecb0f86b3148280f4af7c588cad0d06a29a1b58d96c59928a5cd57ca4816f35e1493771a2a5939255eacced7a4d29978be9b1aac0b3562f2
+  checksum: 10/438a7886a5b99984d30a08c53eac7fd89815d79b3bd7b49b0dd38670b16cb3824174495cab46d7f66023d1a310b104d03ec5f0c4b6cb7086bc8a77f2bfedb05c
   languageName: node
   linkType: hard
 
-"@commitlint/config-conventional@npm:21.2.4":
-  version: 21.2.4
-  resolution: "@commitlint/config-conventional@npm:21.2.4"
-  dependencies:
-    "@commitlint/types": "npm:^21.2.3"
-    conventional-changelog-conventionalcommits: "npm:^10.0.0"
-  checksum: 10/74cee6d2f7b327f3e88c60de7bf5992809305f23a5d725edfd286c15e8e02bfa8f684b61784e71697706b374751c10fa5d1e1d7036555a950802ca134af4441c
-  languageName: node
-  linkType: hard
-
-"@commitlint/config-conventional@npm:^21.2.4":
+"@commitlint/config-conventional@npm:21.3.0, @commitlint/config-conventional@npm:^21.3.0":
   version: 21.3.0
   resolution: "@commitlint/config-conventional@npm:21.3.0"
   dependencies:
@@ -88,7 +78,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@commitlint/format@npm:^21.2.3":
+"@commitlint/format@npm:^21.3.0":
   version: 21.3.0
   resolution: "@commitlint/format@npm:21.3.0"
   dependencies:
@@ -108,7 +98,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@commitlint/lint@npm:^21.2.4":
+"@commitlint/lint@npm:^21.3.0":
   version: 21.3.0
   resolution: "@commitlint/lint@npm:21.3.0"
   dependencies:
@@ -120,7 +110,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@commitlint/load@npm:^21.2.4":
+"@commitlint/load@npm:^21.3.0":
   version: 21.3.0
   resolution: "@commitlint/load@npm:21.3.0"
   dependencies:
@@ -155,7 +145,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@commitlint/read@npm:^21.2.3":
+"@commitlint/read@npm:^21.3.0":
   version: 21.3.0
   resolution: "@commitlint/read@npm:21.3.0"
   dependencies:
@@ -208,7 +198,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@commitlint/types@npm:^21.2.3, @commitlint/types@npm:^21.3.0":
+"@commitlint/types@npm:^21.3.0":
   version: 21.3.0
   resolution: "@commitlint/types@npm:21.3.0"
   dependencies:
@@ -2022,8 +2012,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "paste.gg@workspace:."
   dependencies:
-    "@commitlint/cli": "npm:21.2.4"
-    "@commitlint/config-conventional": "npm:21.2.4"
+    "@commitlint/cli": "npm:21.3.0"
+    "@commitlint/config-conventional": "npm:21.3.0"
     "@favware/cliff-jumper": "npm:6.1.0"
     "@favware/npm-deprecate": "npm:2.0.0"
     "@types/node": "npm:26.6.11"
