@@ -887,44 +887,44 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/darwin-arm64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/darwin-arm64@npm:0.28.1"
+"@yuku-toolchain/darwin-arm64@npm:0.30.0":
+  version: 0.30.0
+  resolution: "@yuku-toolchain/darwin-arm64@npm:0.30.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/darwin-x64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/darwin-x64@npm:0.28.1"
+"@yuku-toolchain/darwin-x64@npm:0.30.0":
+  version: 0.30.0
+  resolution: "@yuku-toolchain/darwin-x64@npm:0.30.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/linux-arm64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/linux-arm64@npm:0.28.1"
+"@yuku-toolchain/linux-arm64@npm:0.30.0":
+  version: 0.30.0
+  resolution: "@yuku-toolchain/linux-arm64@npm:0.30.0"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/linux-x64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/linux-x64@npm:0.28.1"
+"@yuku-toolchain/linux-x64@npm:0.30.0":
+  version: 0.30.0
+  resolution: "@yuku-toolchain/linux-x64@npm:0.30.0"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/win32-arm64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/win32-arm64@npm:0.28.1"
+"@yuku-toolchain/win32-arm64@npm:0.30.0":
+  version: 0.30.0
+  resolution: "@yuku-toolchain/win32-arm64@npm:0.30.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/win32-x64@npm:0.28.1":
-  version: 0.28.1
-  resolution: "@yuku-toolchain/win32-x64@npm:0.28.1"
+"@yuku-toolchain/win32-x64@npm:0.30.0":
+  version: 0.30.0
+  resolution: "@yuku-toolchain/win32-x64@npm:0.30.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1022,7 +1022,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cac@npm:^7.1.0":
+"cac@npm:^7.1.1":
   version: 7.1.1
   resolution: "cac@npm:7.1.1"
   checksum: 10/638ad1b06e3fb7b4b9f7c66f24697f08fc87c54d9fc486834e22160860875b038fba76eb4bfd00638a87315822d7d3a391154c4312fdb78f526d35dcb392381e
@@ -2019,7 +2019,7 @@ __metadata:
     "@types/node": "npm:26.6.11"
     prettier: "npm:3.10.1"
     pretty-quick: "npm:4.2.2"
-    tsdown: "npm:0.23.7"
+    tsdown: "npm:0.23.8"
     typescript: "npm:7.0.2"
     unplugin-replace: "npm:0.9.1"
   languageName: unknown
@@ -2159,14 +2159,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown-plugin-dts@npm:^0.30.0":
-  version: 0.30.2
-  resolution: "rolldown-plugin-dts@npm:0.30.2"
+"rolldown-plugin-dts@npm:^0.30.3":
+  version: 0.30.4
+  resolution: "rolldown-plugin-dts@npm:0.30.4"
   dependencies:
     dts-resolver: "npm:^3.0.0"
     get-tsconfig: "npm:5.0.0-beta.6"
     obug: "npm:^3.0.0"
-    yuku: "npm:^0.28.0"
+    yuku: "npm:^0.30.0"
   peerDependencies:
     "@volar/typescript": ~2.4.0
     "@vue/language-core": ~3.2.0 || ~3.3.0
@@ -2185,7 +2185,7 @@ __metadata:
       optional: true
     vue-tsc:
       optional: true
-  checksum: 10/3f52639129d47c8987bb2995646b3a5076b7339437523aecac0a7db9e83d45c6de3fb8d3d4f69ec083ec0fe2e0175a293be1facbd62edda8b9ce3aa01464f3d3
+  checksum: 10/2123f4022f90734ba9fe4501233b8e844f22dfdb4eee8d37fdd717a76a540164399429aa08eec1177f90ab80e06ee191d90fa20558ab4b855ddb7288e2f73931
   languageName: node
   linkType: hard
 
@@ -2203,7 +2203,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.3.0":
+"rolldown@npm:~1.3.4":
   version: 1.3.4
   resolution: "rolldown@npm:1.3.4"
   dependencies:
@@ -2435,7 +2435,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyexec@npm:^1.0.0, tinyexec@npm:^1.3.1":
+"tinyexec@npm:^1.0.0, tinyexec@npm:^1.4.0":
   version: 1.4.0
   resolution: "tinyexec@npm:1.4.0"
   checksum: 10/2b926427589e5587bf106e0822742915ff98b193e6369403837b270a3df5dfc1859bbf5b3f34f408312219cf0a14a2bc099fabbd5215fb84a34e79a71d5e3667
@@ -2452,35 +2452,35 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyps@npm:^0.5.1":
+"tinyps@npm:^0.5.2":
   version: 0.5.2
   resolution: "tinyps@npm:0.5.2"
   checksum: 10/3fbe582e730eef922de507f294a51fc5b56170b514b6a362a7404ff6cadc063b3e916b5636ae695e02490a0c0e5b8f6f2566bfc8aee11716de4f832c1968f4c8
   languageName: node
   linkType: hard
 
-"tsdown@npm:0.23.7":
-  version: 0.23.7
-  resolution: "tsdown@npm:0.23.7"
+"tsdown@npm:0.23.8":
+  version: 0.23.8
+  resolution: "tsdown@npm:0.23.8"
   dependencies:
-    cac: "npm:^7.1.0"
+    cac: "npm:^7.1.1"
     defu: "npm:^6.1.7"
     empathic: "npm:^2.1.0"
     hookable: "npm:^6.1.2"
     import-without-cache: "npm:^0.4.1"
     obug: "npm:^3.0.0"
     picomatch: "npm:^4.0.7"
-    rolldown: "npm:~1.3.0"
-    rolldown-plugin-dts: "npm:^0.30.0"
-    tinyexec: "npm:^1.3.1"
+    rolldown: "npm:~1.3.4"
+    rolldown-plugin-dts: "npm:^0.30.3"
+    tinyexec: "npm:^1.4.0"
     tinyglobby: "npm:^0.2.17"
-    tinyps: "npm:^0.5.1"
+    tinyps: "npm:^0.5.2"
     unconfig-core: "npm:^7.5.0"
     verkit: "npm:^0.5.0"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
-    "@tsdown/css": 0.23.7
-    "@tsdown/exe": 0.23.7
+    "@tsdown/css": 0.23.8
+    "@tsdown/exe": 0.23.8
     "@vitejs/devtools": "*"
     publint: ^0.3.8
     tsx: "*"
@@ -2508,7 +2508,7 @@ __metadata:
       optional: true
   bin:
     tsdown: ./dist/run.mjs
-  checksum: 10/0dc9c1cb8e49f55c2a473dac5c9cd946202fcbbd88075b27ea888fe17039ec2aa1ba2874925f35df001931d00768541607794c49a6931a274a12ade6efd0ac2a
+  checksum: 10/8227067cc469384130af883f55c7e21e63e8055a4d8a88575f0270922892ca9a0cf86e1450305ee951d0a4dc9296d2afb05e3989a4f2bdb9eb2263a2db10081a
   languageName: node
   linkType: hard
 
@@ -2879,18 +2879,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yuku@npm:^0.28.0":
-  version: 0.28.1
-  resolution: "yuku@npm:0.28.1"
+"yuku@npm:^0.30.0":
+  version: 0.30.0
+  resolution: "yuku@npm:0.30.0"
   dependencies:
-    "@yuku-toolchain/darwin-arm64": "npm:0.28.1"
-    "@yuku-toolchain/darwin-x64": "npm:0.28.1"
-    "@yuku-toolchain/linux-arm64": "npm:0.28.1"
-    "@yuku-toolchain/linux-x64": "npm:0.28.1"
-    "@yuku-toolchain/win32-arm64": "npm:0.28.1"
-    "@yuku-toolchain/win32-x64": "npm:0.28.1"
+    "@yuku-toolchain/darwin-arm64": "npm:0.30.0"
+    "@yuku-toolchain/darwin-x64": "npm:0.30.0"
+    "@yuku-toolchain/linux-arm64": "npm:0.30.0"
+    "@yuku-toolchain/linux-x64": "npm:0.30.0"
+    "@yuku-toolchain/win32-arm64": "npm:0.30.0"
+    "@yuku-toolchain/win32-x64": "npm:0.30.0"
   peerDependencies:
-    "@yuku-toolchain/wasm": 0.28.1
+    "@yuku-toolchain/wasm": 0.30.0
   dependenciesMeta:
     "@yuku-toolchain/darwin-arm64":
       optional: true
@@ -2907,6 +2907,6 @@ __metadata:
   peerDependenciesMeta:
     "@yuku-toolchain/wasm":
       optional: true
-  checksum: 10/ea82ae8b64ffbb221f45b5978b91f84c9a728c6e5dfac0566aa69580835d9571af4bc67eb17bd9bf21ad6b116901f69ae23074625bf8887a5791df6db98b2423
+  checksum: 10/5bd6aeabb0ff1f614530d2fced971f118981b4c301741d180d88d15f05daf5065d536fc7a5851ba3eff36cf78207c21e370fff6b64098e9679876808590c631e
   languageName: node
   linkType: hard
