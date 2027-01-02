@@ -2014,7 +2014,7 @@ __metadata:
     "@types/node": "npm:26.6.12"
     prettier: "npm:3.10.3"
     pretty-quick: "npm:4.2.2"
-    tsdown: "npm:0.23.12"
+    tsdown: "npm:0.23.13"
     typescript: "npm:7.1.2"
     unplugin-replace: "npm:0.9.1"
   languageName: unknown
@@ -2429,7 +2429,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyexec@npm:^1.0.0, tinyexec@npm:^1.5.1":
+"tinyexec@npm:^1.0.0, tinyexec@npm:^1.6.0":
   version: 1.6.0
   resolution: "tinyexec@npm:1.6.0"
   checksum: 10/264196f6f91c7fc042e8a2c2062bd3c6b06bc7bc7b56739de476e98341828e542a35386359bfae0191d0b7b947e09f112a856acb32237d44e9c4b68df71dff26
@@ -2453,9 +2453,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsdown@npm:0.23.12":
-  version: 0.23.12
-  resolution: "tsdown@npm:0.23.12"
+"tsdown@npm:0.23.13":
+  version: 0.23.13
+  resolution: "tsdown@npm:0.23.13"
   dependencies:
     cac: "npm:^7.1.1"
     defu: "npm:^6.1.7"
@@ -2466,15 +2466,15 @@ __metadata:
     picomatch: "npm:^4.0.7"
     rolldown: "npm:~1.6.0"
     rolldown-plugin-dts: "npm:^0.31.3"
-    tinyexec: "npm:^1.5.1"
+    tinyexec: "npm:^1.6.0"
     tinyglobby: "npm:^0.2.17"
     tinyps: "npm:^0.5.2"
     unconfig-core: "npm:^7.5.0"
     verkit: "npm:^0.5.0"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
-    "@tsdown/css": 0.23.12
-    "@tsdown/exe": 0.23.12
+    "@tsdown/css": 0.23.13
+    "@tsdown/exe": 0.23.13
     "@vitejs/devtools": "*"
     publint: ^0.3.8
     tsx: "*"
@@ -2502,7 +2502,7 @@ __metadata:
       optional: true
   bin:
     tsdown: ./dist/run.mjs
-  checksum: 10/e0737c8afe4e784032c22f2176a7675368ee75a043cebc93a97fd42a4fe6ef3cd6fc4f013aa1bcd615addec270a0cbfb7cd4fc20b8f249ce2dfd32673e98a17a
+  checksum: 10/4b90fb799ca3236c2269e6041560bdd9b082882659e441e6ea745b3aff1b3b978f2bf9914c00d6c714caf42bad7dc11ebcbeb6fd30aa6e6ffe3e3099b6284d9d
   languageName: node
   linkType: hard
 
